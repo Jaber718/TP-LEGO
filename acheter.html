@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Page lego acheter</title>
+    <link rel="stylesheet" href="stylelego.css">
+</head>
+
+
+<body>
+    <div id="container">
+        <h1 id="hautpage">LEGO Webstore</h1>
+
+        <hr>
+
+        <ul>
+            <li><a href="Accueil.html">Accueil</a></li>
+            <li><a href="Acheter.html">Acheter</a></li>
+        </ul>
+        <hr>
+
+        <h2>Acheter des LEGO</h2>
+
+        <p>Remplissez le formulaire ci-dessous pour commander des LEGO !</p>
+
+        <h3>Informations personnelles</h3>
+        <p>Civilité :</p>
+        <form action="#">
+
+            <p><input type="checkbox" name="Mr" id="Mr">Mr <input type="checkbox" name="Mme" id="Mme">Mme</p>
+            <br>
+            <label for="pseudo">Pseudo :</label>
+            <br>
+            <input type="text" name="pseudo" id="pseudo" placeholder="Ici votre pseudo....">
+            <br>
+            <label for="nom">NOM :</label>
+            <br>
+            <input type="text" name="nom" id="nom" placeholder="Ici votre nom....">
+            <br>
+            <label for="email">Email :</label>
+            <br>
+            <input type="text" name="email" id="email" placeholder="Ici votre email....">
+
+
+        <h3>Informations de livraison</h3>
+
+        <select name="nbboite" id="nbboite">
+            <option value="1boite">1 boite</option>
+            <option value="2boite">2 boite</option>
+            <option value="3boite">3 boite</option>
+        </select>
+
+        <br>
+            <label for="addresse">Addresse de livraison :</label>
+            <br>
+            <textarea name="addresse" id="addresse"></textarea>
+
+        <h3>Confirmation</h3>
+
+        <p><input type="checkbox" name="confirmation" id="confirmation">J'ai relu ma commande et certifie que ces informations sont correctes.</p>
+
+            <button>Confirmer la commande</button>
+        </form>
+
+        <hr>
+        <nav>
+            <a href="#hautpage">Retour en haut de page</a>
+        </nav>
+
+        <p>
+            TP1 : Découverte de HTML et CSS
+        </p>
+
+        <p>
+            L2 Développement Web - 2018
+        </p>
+
+
+    </div>
+    
+</body>
+</html>
